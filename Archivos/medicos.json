@@ -1,0 +1,22 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Jorge Espinoza Bonilla",
+    "CedulaProfesional": "106440332",
+    "Especialidad": "Medicina General",
+    "Telefono": "23012545",
+    "Correo": "jorge.espinoza@vitali.cr",
+    "HorarioConsulta": "7:00 a.m. a 2:00 p.m.",
+    "Estado": "Activo"
+  },
+  {
+    "Id": 2,
+    "Nombre": "M\u00F3nica Acu\u00F1a Ortiz",
+    "CedulaProfesional": "305450778",
+    "Especialidad": "Dermatolog\u00EDa",
+    "Telefono": "21034455",
+    "Correo": "monica.acu\u00F1a@vitali.cr",
+    "HorarioConsulta": "8:00 a.m. a 3:00 p.m.",
+    "Estado": "Inactivo"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Seidy Castillo L\u00F3pez",
+    "Cedula": "102540658",
+    "FechaNacimiento": "1990-11-25T00:00:00",
+    "Genero": "Femenino",
+    "Direccion": "Cartago",
+    "Telefono": "84566845",
+    "Correo": "seidy@gmail.com",
+    "EstadoClinico": "Seguimiento m\u00E9dico actualizado",
+    "FechaRegistro": "2026-12-03T00:00:00"
+  },
+  {
+    "Id": 3,
+    "Nombre": "Josue Hern\u00E1ndez Jim\u00E9nez",
+    "Cedula": "103210789",
+    "FechaNacimiento": "1988-02-09T00:00:00",
+    "Genero": "Masculino",
+    "Direccion": "San Jos\u00E9",
+    "Telefono": "84592545",
+    "Correo": "josuejimenez@gmail.com",
+    "EstadoClinico": "Consulta general pendiente",
+    "FechaRegistro": "2026-12-04T00:00:00"
+  }
+]

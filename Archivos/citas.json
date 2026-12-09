@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "IdPaciente": 1,
+    "IdMedico": 1,
+    "Fecha": "2026-12-10T00:00:00",
+    "Hora": "9:00 a.m.",
+    "Especialidad": "Medicina General",
+    "Estado": "Confirmada"
+  },
+  {
+    "Id": 3,
+    "IdPaciente": 3,
+    "IdMedico": 1,
+    "Fecha": "2026-12-12T00:00:00",
+    "Hora": "1:00 p.m.",
+    "Especialidad": "Medicina General",
+    "Estado": "Pendiente"
+  },
+  {
+    "Id": 2,
+    "IdPaciente": 2,
+    "IdMedico": 2,
+    "Fecha": "2026-12-11T00:00:00",
+    "Hora": "10:00 a.m.",
+    "Especialidad": "Dermatolog\u00EDa",
+    "Estado": "Cancelada"
+  }
+]
